@@ -1,0 +1,45 @@
+# BLS Bulletin 699, cost of living, 1913–41
+
+Read 2026-11-22 from the FRASER PDF. The letter of transmittal, the introduction, the weight tables on printed pages 24–25, the linking paragraph on printed page 30, Table 1, Table 2, and the Boston opening of Table 3 were read from the page images. The later city blocks and the item lists in Tables 4–23 were not gated. `raw/` has no copy. This is the 1935–39 compilation named on [[bls-mlr-1941-cost-of-living]]. It is not Table Cc1 and it does not print 9.60 or 9.900.
+
+## Citation
+
+- Remote primary: U.S. Bureau of Labor Statistics, *Changes in Cost of Living in Large Cities in the United States, 1913–41*, Bulletin No. 699 (Washington: Government Printing Office, 1941). Prepared by the Cost of Living Division, Faith M. Williams, chief, and the Retail Price Division, Stella Stewart, chief. Letter of transmittal, printed page vii, Washington, August 13, 1941, A. F. Hinrichs, Acting Commissioner, to Frances Perkins. FRASER title: https://fraser.stlouisfed.org/title/315. PDF read this pass: https://fraser.stlouisfed.org/files/docs/publications/bls/bls_chcostlivlgcit_1941.pdf. The file has 122 PDF pages. Printed page vii is PDF page 7. Printed page 3 is PDF page 13. Printed page 24 is PDF page 34. Printed page 25 is PDF page 35. Printed page 30 is PDF page 40. Printed page 43 is PDF page 53. Printed page 44 is PDF page 54. Printed page 45 is PDF page 55. The sibling URL `bls_0699_1941.pdf` did not return a file on this pass.
+- Local raw: missing (`research/raw/` is empty)
+- Related: [[bls-mlr-1941-cost-of-living]], [[bls-cpi-u]], [[bls-cpi-reference-base-1988]], [[long-run-price-index]], [[bureau-of-labor-statistics]]
+
+## Core thesis
+
+The Bureau’s revised cost-of-living index for wage earners and lower-salaried workers in large cities is on a 1935–39 base. Table 1 and Table 2 both put the 1913 all-items average at 70.7. The November 15, 1940 all-items and food cells are the same 100.1 and 95.9 already gated from the January 1941 Monthly Labor Review.
+
+## Verified Facts & Numbers
+
+### This pass — 2026-11-22 — KEEP
+
+- KEEP. Printed page vii. The letter transmits indexes of changes in cost of living in large cities from 1913 to June 1941. Prices were collected by the Retail Price Division. The report was prepared by the Cost of Living Division. The date on the page image is August 13, 1941.
+- KEEP. Printed page 3. The incomes of the wage-earner and clerical group covered by the index ranged from $500 up and averaged $1,524. Table 2 shows estimated annual averages from 1913 through 1940, based on average costs in 1935–39 as 100. At the request of the National Defense Advisory Commission, monthly estimates for 20 cities begin in October 1940. October and November 1940, and January, February, April, and May 1941, are in Tables 1 and 3.
+- KEEP. Printed page 24, Table VIII, percentage distribution of money disbursements. Actual disbursements, 1917–19: food 37.5, clothing 15.5, rent 13.6, fuel, electricity, and ice 4.8, housefurnishings 4.4, miscellaneous 17.0, insurance 2.6, other savings 4.6. Actual disbursements, 1934–36: food 34.0, clothing 10.3, rent 17.5, fuel 6.7, housefurnishings 4.0, miscellaneous 26.8, and insurance with other savings 0.7. The same goods repriced at 1935–39 costs, for the 1917–19 basket: food 29.6, clothing 13.1, rent 15.3, fuel 6.1, housefurnishings 4.5, miscellaneous 23.2, insurance 3.6, other savings 4.6. For the 1934–36 basket at 1935–39 costs: food 33.6, clothing 10.4, rent 18.0, fuel 6.4, housefurnishings 4.2, miscellaneous 26.7, and insurance with other savings 0.7. Each column totals 100.0.
+- KEEP. Printed page 25, Table IX, relative importance in the all-items calculation. Original index, 1923–25: food 31.6, clothing 14.1, rent 19.8, fuel 6.0, housefurnishings 4.8, miscellaneous 23.7. Original index, 1935–39: 31.1, 13.8, 16.0, 6.3, 4.7, and 28.1. New index, 1935–39: 33.9, 10.5, 18.1, 6.4, 4.2, and 26.9. Each column totals 100.0. Footnote 1: savings other than life insurance are out of the base, so these shares sit above column 3 of Table VIII.
+- KEEP. Printed page 30. Earlier group indexes for each city are linked to the new group indexes to carry the series back to 1913. From 1930 on, the all-items index uses 1934–36 expenditure weights. From 1913 to 1925, it uses 1917–19 expenditure weights. For 1925 through December 1929, the weights are an average of the new and original group weights. The 19 city indexes available from 1913 through 1917 were combined without population weights, and that method is retained. From 1918 through 1924 the city indexes use average population in 1920–30. From 1930 they use 1930 population.
+- KEEP. Printed page 43, Table 1, 1935–39 average = 100. 1913 average: all items 70.7, food 79.9, clothing 69.3, rent 92.2, fuel, electricity, and ice 61.9, housefurnishings 59.1, miscellaneous 50.9. December 1914 all items is 72.6. November 15, 1940: all items 100.1, food 95.9, clothing 101.6, rent 104.7, fuel 100.3, housefurnishings 100.6, miscellaneous 101.7. September 15, 1940 all items is 100.4 and food is 97.2. June 15, 1941, the last row: all items 104.6, food 105.9, clothing 103.3, rent 105.8, fuel 101.4, housefurnishings 105.3, miscellaneous 103.3.
+- KEEP. Printed page 44, Table 2, estimated annual averages, 1935–39 = 100. Year 1913 repeats the Table 1 average in every column: 70.7, 79.9, 69.3, 92.2, 61.9, 59.1, 50.9. Year 1914 all items is 71.8, which is not the December 1914 cell of 72.6. Years 1935 through 1939, all items: 98.1, 99.1, 102.7, 100.8, 99.4. Food in those years: 100.4, 101.3, 105.3, 97.8, 95.2.
+
+Adversarial check on the strongest KEEP, the 1913 all-items level of 70.7. The six group indexes in that row, weighted by Table IX’s new-index shares for 1935–39, equal 71.187. Weighted by the original-index shares for 1923–25, they equal 71.889. Page 30 says the 1913–25 all-items index uses 1917–19 weights, not those two columns. The 1917–19 basket repriced at 1935–39 costs, the six groups on printed page 24 excluding savings, sums to 91.8. Scaling 29.6, 13.1, 15.3, 6.1, 4.5, and 23.2 by that total and applying them to the six 1913 group indexes gives 70.893. None of the printed weight columns reproduces 70.7. The cell stays as printed. The numerical aggregator for 1913 is not on these pages.
+
+The same check against [[bls-mlr-1941-cost-of-living]]. Table 1’s November 15, 1940 cells, 100.1 and 95.9, are the cells that review printed. September 15, 1940 is 100.4. 100.1 / 100.4 − 1 is −0.2988 percent, the review’s three-tenths of 1 percent. Food 95.9 / 97.2 − 1 is −1.337 percent, the review’s 1.3 percent food decline from September 15 to November 15. Table 2’s five all-items annuals for 1935–39 average 100.02. The five food annuals average 100.0. The stated base holds at the printed precision.
+
+The BLS Public Data API v2, status `REQUEST_SUCCEEDED`, was read the same day for the rebase. CUUR0000SA0 annual averages, period M13, for 1935 through 1939 are 13.7, 13.9, 14.4, 14.1, and 13.9. Their mean is 14.00. 70.7 × 14.00 / 100 is 9.898, which rounds to the same call’s 1913 CPI-U annual of 9.9. CWUR0000SA0 annual averages for those years are 13.8, 13.9, 14.4, 14.2, and 14.0. Their mean is 14.06. 70.7 × 14.06 / 100 is 9.940. The same call’s 1913 CPI-W annual is 10.0. The wage-earner index in this bulletin does not rebase onto that 10.0 by the 1935–39 CPI-W mean.
+
+## Contested Claims
+
+CONTESTED with [[historical-statistics-cc1]] and [[measuringworth-uscpi]]. The 1913 level in this bulletin is 70.7 on a 1935–39 base. The proportional rebase by the 1935–39 CPI-U mean rounds to the API’s one-decimal CPI-U annual of 9.9. The product 9.898 is not the three-decimal HSUS print 9.900, and it is not MeasuringWorth’s 9.60. The CPI-W rebase, 9.940, is not the API’s CPI-W annual of 10.0. Both current annuals and both long-run prints stay. The 0.300 gap on the 1982–84 base is unchanged.
+
+CONTESTED inside the construction, as a limit rather than a rejected cell. Page 30 assigns 1917–19 weights to 1913–25. The weight columns that are actually printed do not recover the 70.7 all-items cell. The 70.7 remains the table’s number.
+
+## Disproven Ideas / Dead Ends
+
+DROP. Printed pages vii, 3, 24, 25, 30, and 43–45 do not state 9.60 or 9.900. Treating 70.7 as a 1982–84 consumer-price level is a broken citation. Table 3 for Boston begins at December 1914, and the extracted text of the file has no other 1913 data row, so the 1913 all-cities average is not an average of city rows printed in this bulletin. Claim 45 stays DROP. OpenAlex for DOI 10.1111/1468-0262.00109, updated 2026-11-22T12:46:00.618207, returns `is_oa` false, `any_repository_has_fulltext` false, and `has_fulltext` false. That timestamp is later than 2026-11-21T10:27:49.728292. The March 2000 body was not opened.
+
+## Next Open Hypothesis
+
+See [[next-hypotheses]]. Question 6(a) still needs the Econometrica results section. [[bls-cpi-reference-base-1988]] prints the factors that carry a 1967=100 index onto 1982–84=100, .3338279 and .3357176. Neither multiplies 70.7 onto 9.9 or 10.0. The 1935–39=100 to 1967=100 factor is still unread.
