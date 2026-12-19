@@ -1,0 +1,3 @@
+# Christopher Hanes
+
+Author of the prices essay in Historical Statistics of the United States, Millennial Edition, read on [[hsus-prices-essay]]. The chapter lists him as editor, with Peter H. Lindert and Robert A. Margo as associate editors. He is not the compiler of series Cc1. The essay assigns that series in pieces to Hoover, Lebergott, Long, Rees, and David and Solar. Rees’s own 1913 index was read on [[rees-cost-of-living-1961]]. The 1920 BLS page he cites for the 1913 figure was read on [[bls-mlr-1920-cost-of-living]]. It does not use his phrase “retail food prices,” and it does not print 9.900.

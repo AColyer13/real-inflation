@@ -1,0 +1,3 @@
+# Albert Rees
+
+Author, with Donald P. Jacobs, of the NBER cost-of-living index in [[rees-cost-of-living-1961]]. The 1913 all-items level in that chapter is 99 when 1914 is 100. He is not the compiler of HSUS series Cc1. [[hsus-prices-essay]] assigns the 1890–1914 portion of Table Cc1–2 to his index. [[bls-handbook-1555]] footnote 1 and [[bls-handbook-1705]] footnote 1 assign his cost-of-living index to 1890–1912. The 1913 cells left outside that splice are 34.5 on a 1957–59=100 base and 29.7 on a 1967=100 base. [[measuringworth-uscpi]] cites his book page 74 for the same years and prints 9.6 on a 1982–84 base. Those later uses are on [[long-run-price-index]].
