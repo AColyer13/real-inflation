@@ -1,45 +1,34 @@
 # Real inflation
 
-A Next.js skeleton for a site about what counts as a good deal today, set against historical prices, and the true cost of inflation.
+A sourced record of nominal and real prices, CPI measurement, and the measured costs of inflation.
 
-Pages are placeholders. The historical chart draws invented sample numbers and labels them as fake. The calculator form does not adjust a price. Copy, series, and calculations are left for the owner.
+The public site is a zero-dependency static build. `scripts/build.js` compiles `research/findings.tsv` and the wiki under `research/wiki/` into `_site/` with hash routing, so the same files work at [https://acolyer13.github.io/real-inflation/](https://acolyer13.github.io/real-inflation/).
 
-## Planned sections
+## What the site publishes
 
-| Route | Role |
-| --- | --- |
-| `/` | Landing page and map of the site |
-| `/overview` | Nominal versus real prices, and the question the site answers |
-| `/historical-prices` | Chart of prices over time. The current chart is a placeholder component fed by fake sample data in `src/data/fake-sample-prices.ts` |
-| `/good-deal` | “Is this a good deal?” calculator form. No index is wired up |
-| `/true-cost` | How inflation shows up in pay, savings, rent, and other bills |
-| `/methodology` | Series definitions, base years, and citations |
+- The 55 ledger rows in `research/findings.tsv`, with the original `kept` and `dropped` labels
+- Three syntheses: `real-inflation-brief`, `next-hypotheses`, and `legacy-findings-inventory`
+- 75 source pages, 15 entity pages, and 6 concept pages
+- The research brief, findings log, wiki index, and wiki log
 
-## Data ideas
+Legacy `kept` rows stay LEGACY-UNVERIFIED on the wiki inventory. The site does not invent sample prices.
 
-None of these sources are connected. When the real series land, likely places to start:
+## Build locally
 
-- **BLS CPI** — Consumer Price Index (CPI-U, CPI-W), item categories, and regional indexes from the Bureau of Labor Statistics.
-- **FRED** — St. Louis Fed series such as `CPIAUCSL` (CPI, all urban consumers, all items), plus wages, rent, and related indexes.
-- **BLS average prices** — published average prices for specific goods (milk, gasoline, bread) when a sticker-price history fits better than an index.
-- **BEA PCE** — Personal consumption expenditures price index, if a broader deflator is useful.
-
-Keep nominal and real figures labeled, record the base period, and say when a series is seasonally adjusted. The good-deal form should stay empty of answers until one of these sources is wired in.
-
-## Run locally
+Node.js is the only requirement.
 
 ```bash
-npm install
-npm run dev
+node scripts/build.js
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Serve `_site/` over HTTP, then open the local URL:
 
 ```bash
-npm run build
-npm run start
+python3 -m http.server --directory _site 4173
 ```
 
-## Stack
+Open [http://localhost:4173](http://localhost:4173). Hash routes such as `#/findings` and `#/page/cpi-u` work on GitHub Pages because asset paths are relative (`./assets/...`).
 
-Next.js (App Router), TypeScript, and Tailwind CSS.
+## Research files
+
+Future research is governed by [research/AGENTS.md](research/AGENTS.md). `research/findings.tsv`, `research/findings-log.md`, and `research/research-brief.md` are provenance and stay byte-preserved.
