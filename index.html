@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Real Inflation — sourced prices, CPI measurement, and the cost of inflation</title>
+    <meta
+      name="description"
+      content="A sourced record of nominal and real prices, CPI measurement, and the measured costs of inflation."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-top">
+        <p class="masthead-kicker">Sourced research record</p>
+        <div class="masthead-tools">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">
+            Dark mode
+          </button>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="site-nav"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+      <div class="masthead-brand">
+        <a class="wordmark" href="#/">Real Inflation</a>
+        <p class="masthead-deck">
+          Nominal prices, real prices, CPI measurement, and the measured costs of inflation.
+        </p>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#/" data-nav="home">Front page</a>
+        <a href="#/overview" data-nav="overview">Overview</a>
+        <a href="#/findings" data-nav="findings">Findings</a>
+        <a href="#/syntheses" data-nav="syntheses">Syntheses</a>
+        <a href="#/sources" data-nav="sources">Sources</a>
+        <a href="#/entities" data-nav="entities">Entities</a>
+        <a href="#/concepts" data-nav="concepts">Concepts</a>
+        <a href="#/briefs" data-nav="briefs">Briefs</a>
+        <a href="#/search" data-nav="search">Search</a>
+      </nav>
+      <form class="masthead-search" id="masthead-search" role="search">
+        <label class="sr-only" for="masthead-q">Search the record</label>
+        <input
+          id="masthead-q"
+          name="q"
+          type="search"
+          placeholder="Search the record"
+          autocomplete="off"
+        />
+        <button type="submit">Search</button>
+      </form>
+    </header>
+
+    <main id="main" class="main" tabindex="-1">
+      <div id="app" class="app">
+        <p class="loading">Loading the research record…</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Figures on this site are compiled from <code>research/findings.tsv</code> and the wiki under
+        <code>research/wiki/</code>. Legacy ledger rows stay as filed. No sample prices are shown.
+      </p>
+      <p>
+        Built as a static site for
+        <a href="https://acolyer13.github.io/real-inflation/">GitHub Pages</a>.
+      </p>
+    </footer>
+
+    <script src="./assets/site.js"></script>
+  </body>
+</html>
